@@ -304,7 +304,7 @@
               👧 SARA · NACIDA EL 12 DE JULIO DE 2024
             </span>
             <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-500 border border-amber-500/30">
-              🚦 FILTROS ACTIVOS: ≤ SGS ($4,91M/MES) + INGLÉS C1 + JARDÍN BILINGÜE · 10 COLEGIOS ELEGIBLES (MIXTOS) (INCL. RICHMOND, EJE CL 170 Y VECINOS CAS) + 3 JARDINES
+              🚦 ETAPA 1 CERRADA (🏡 MATRICULADA EN JCN) · 10 COLEGIOS MIXTOS ELEGIBLES (C1 · ≤ SGS $4,91M/MES · SIN CARGA PUNITIVA)
             </span>
           </div>
           <div class="flex flex-wrap items-center gap-2 no-print">
@@ -572,6 +572,52 @@
       </div>
     </div>
 
+    <!-- 🧭 GUÍA INTERACTIVA DE DECISIÓN: ¿CUÁNTOS AÑOS DEJAR A SARA EN EL JCN ANTES DEL COLEGIO GRANDE? -->
+    <div id="jcn-stay-decision-guide" class="bg-gradient-to-br from-slate-900 via-slate-900 to-sky-950/60 border-2 border-sky-500/50 rounded-3xl p-4 sm:p-5 shadow-xl space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2 border-b border-sky-500/25 pb-3">
+        <div>
+          <div class="flex flex-wrap items-center gap-2 mb-1">
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-black bg-sky-400 text-slate-950">🧭 GUÍA DE DECISIÓN · ETAPA JCN ➔ COLEGIO</span>
+            <span id="stay-guide-dest-pill" class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40">Simulando salto hacia: 🇺🇸 CAS (Cal. A)</span>
+          </div>
+          <h3 class="text-base sm:text-lg md:text-xl font-extrabold text-white">
+            ⏳ ¿Cuánto Tiempo Conviene que Sara Esté en el 🏡 JCN antes de Pasar al Colegio?
+          </h3>
+          <p class="text-xs text-slate-300 mt-0.5">Compara los <b>4 momentos posibles de salto</b> cruzando <b>disponibilidad real de cupos</b>, <b>madurez emocional de Sara</b>, <b>ahorro financiero</b> y <b>fechas de admisión</b>. Haz clic en cualquier tarjeta para simular ese escenario arriba.</p>
+        </div>
+      </div>
+
+      <!-- 4 Tarjetas Dinámicas de Escenario (Se adaptan automáticamente a Cal. A o Cal. B según el colegio elegido arriba) -->
+      <div id="jcn-stay-cards" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3 text-xs">
+        <!-- Rellenado dinámicamente por JS -->
+      </div>
+
+      <!-- Semáforo Práctico: 4 Señales Reales para Tomar la Decisión en 2027–2028 -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-[11.5px]">
+        <div class="p-3.5 rounded-2xl border border-emerald-500/35 bg-emerald-950/25 space-y-1.5">
+          <div class="font-extrabold text-emerald-300 text-xs">✅ Señales de que conviene dejarla 1 AÑO MÁS en el JCN (2 o 3 años totales):</div>
+          <div class="text-slate-200">• <b>1. Cupo confirmado en Kínder / Transición:</b> El colegio grande elegido confirma que abre cupos reales en Kínder (o Transición) sin recargo extra de tarifa base.</div>
+          <div class="text-slate-200">• <b>2. Ahorro masivo sin perder calidad:</b> Cada año extra en JCN te ahorra entre <b>$17M y $32M netos</b> mientras Sara disfruta <b>piscina climatizada propia</b>, grupos pequeños y trayecto de 8 min.</div>
+          <div class="text-slate-200">• <b>3. Madurez y sueño:</b> Si a los 3,5–4 años Sara todavía disfruta siestas, necesita atención muy personalizada o le cuesta madrugar a rutas largas de 30–45 min.</div>
+        </div>
+        <div class="p-3.5 rounded-2xl border border-amber-500/35 bg-amber-950/20 space-y-1.5">
+          <div class="font-extrabold text-amber-300 text-xs">🚦 Señales de que conviene dar el salto MÁS TEMPRANO (1 año Cal. A / 1,5 años Cal. B):</div>
+          <div class="text-slate-200">• <b>1. Colegio de cupos muy cerrados (ej. Saint George’s, Vermont, Buckingham):</b> En varios colegios Cal. B top, el grueso de cupos nuevos se abre en <b>Prekínder (Ago 2028)</b>; esperar a Kínder o Transición depende de retiros.</div>
+          <div class="text-slate-200">• <b>2. Tarifa base de entrada (ej. CAS):</b> Confirmar en 2027 con Admisiones del CAS si entrar en Kínder (2029) tiene exactamente el mismo ajuste anual MEN o una base nueva más alta que Prekínder (2028).</div>
+          <div class="text-slate-200">• <b>3. Integración de grupo:</b> Si ya decidieron 100% el colegio grande y prefieren que arme su grupo de amigas desde el primer año de Prekínder.</div>
+        </div>
+      </div>
+
+      <!-- Línea de Tiempo de Acción (Qué hacer y cuándo, sin afán) -->
+      <div class="p-3 rounded-2xl border border-slate-700/80 bg-slate-950/60 text-[11px] text-slate-300 flex flex-wrap items-center justify-between gap-2">
+        <span>🗓️ <b>Tu Calendario Sin Estrés:</b></span>
+        <span><b>Ene–Ago 2027:</b> Disfrutar adaptación en JCN (<i>Tots</i>) ·</span>
+        <span><b>Sep–Nov 2027:</b> Visitar Top 3 colegios y preguntar cupos en PK vs. Kínder ·</span>
+        <span><b>Feb / Ago 2028:</b> Decidir si salta a Prekínder o hace <i>Tikes</i> en JCN (ahorrando $18M–$32M) ·</span>
+        <span><b>Feb / Ago 2029 (⭐ Punto Dulce):</b> Salto ideal a Kínder con 4,6–5,1 años.</span>
+      </div>
+    </div>
+
     <!-- RANKING INTERACTIVO: DEL MÁS BARATO AL MÁS CARO (10 COLEGIOS ELEGIBLES (MIXTOS)) -->
     <div id="ranking-costo-elegibles" class="bg-[var(--card)] border-2 border-emerald-500/50 rounded-2xl p-4 sm:p-5 shadow-md space-y-3">
       <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
@@ -634,13 +680,11 @@
               <tr class="bg-amber-500/10"><td class="p-1.5 font-semibold text-amber-300">🦁 Colegio Bilingüe Clermont (Cal. B · <b>A 1 cuadra del CAS en Tv. 80 # 213A-17</b>)</td><td class="p-1.5"><b>C1 Certificado (Cambridge International)</b> + Sello Francófono Alianza Francesa (desde <i>Nursery</i>)</td><td class="p-1.5"><b>$3,87M–$4,85M</b> (c/comida y ruta)</td><td class="p-1.5 font-bold text-amber-300">~$615,0M</td></tr>
               <tr class="bg-purple-500/10"><td class="p-1.5 font-semibold text-purple-300">👑 Colegio Bilingüe Buckingham (Cal. B · <b>Misma Cll. 214 del CAS: Cra. 52 # 214-55</b>)</td><td class="p-1.5"><b>C1/C2 Certificado (Continuum 3 programas del IB + Preescolar Finlandés HEI Schools)</b> + CIS</td><td class="p-1.5"><b>$4,15M–$4,90M</b> (según modalidad anticipo)</td><td class="p-1.5 font-bold text-purple-300">~$690,0M</td></tr>
               <tr class="bg-emerald-500/5"><td class="p-1.5 font-semibold text-emerald-300">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Colegio Nueva Inglaterra — NES (Cal. A)</td><td class="p-1.5"><b>C1 certificado (IELTS Cambridge)</b> + Cambridge ICE + Diploma IB + ICFES <b>353,1 pts (#25 Bogotá)</b></td><td class="p-1.5"><b>$3,20M–$4,00M</b> (Plan Completo c/comida y ruta)</td><td class="p-1.5 font-bold text-emerald-400">~$571,0M</td></tr>
-              <tr><td class="p-1.5 font-semibold">🌱➔🛩️ Ruta GCB Journey (American Garden ➔ GCB)</td><td class="p-1.5">C1 certificado (Cambridge IGCSE + Diploma IB)</td><td class="p-1.5">$1,82M jardín · $4,29M–$4,54M</td><td class="p-1.5">~$605M</td></tr>
               <tr><td class="p-1.5 font-semibold">🛩️ GCB directo en Guaymaral (Cal. B)</td><td class="p-1.5">C1 certificado (IGCSE + IB)</td><td class="p-1.5">$4,29M–$4,54M</td><td class="p-1.5">~$654M–$692M</td></tr>
               <tr><td class="p-1.5 font-semibold">🇺🇸 CAS — Colombo Americano (Cal. A)</td><td class="p-1.5">C1 certificado (Cambridge / IB, exámenes a $0)</td><td class="p-1.5">$3,42M–$4,50M</td><td class="p-1.5">~$673M–$748M</td></tr>
               <tr><td class="p-1.5 font-semibold">🌎 Gimnasio Vermont (Cal. B)</td><td class="p-1.5">C1 certificado (IB / IELTS)</td><td class="p-1.5">$4,50M–$4,85M</td><td class="p-1.5">~$715M–$767M</td></tr>
               <tr class="bg-emerald-500/10"><td class="p-1.5 font-bold text-emerald-400">🇬🇧 Saint George’s — Opción A (TOPE)</td><td class="p-1.5 font-bold">C1/C2 (CAE / CPE)</td><td class="p-1.5 font-bold">$4,91M</td><td class="p-1.5 font-bold">$794,9M</td></tr>
-              <tr class="bg-emerald-500/15 border-t-2 border-emerald-500/50"><td class="p-1.5 font-bold text-emerald-300">🏡 Jardín Infantil Campestre del Norte — JCN (<i>Grupo Nueva Inglaterra</i> · Cll. 180 # 67-80) <span class="px-1.5 py-0.5 rounded bg-emerald-500 text-slate-950 text-[10px] font-extrabold">✅ OFICIAL 2027</span></td><td class="p-1.5"><b>🟢 SÍ ES BILINGÜE</b> (Bilingüismo progresivo 1–6a + <b>Único jardín con PISCINA CLIMATIZADA PROPIA en 6.400 m²</b>) ➔ Empalma con CNI / Hontanar (C1+IB) o SGS (C1/C2)</td><td class="p-1.5 font-bold text-emerald-400">$1,80M s/ruta · <b>$2,05M c/ruta</b> (8am–2pm)<br/><span class="text-[10px] font-normal block">Tardes Campestres 4:30pm: $2,01M–$2,28M · Mat. $1,9M (hasta 1-dic) + Mat. $790k</span></td><td class="p-1.5 font-bold text-emerald-400">$32,38M s/ruta – <b>$36,13M c/ruta</b> (15m) · <b>~$508M</b> (14a Grupo Nueva Inglaterra)</td></tr>
-              <tr class="bg-lime-500/10"><td class="p-1.5 font-bold text-lime-300">🌱 Jardín Infantil American Garden by GCB (La Calleja · Cll. 127B Bis # 19-94)</td><td class="p-1.5"><b>🟢 SÍ ES BILINGÜE</b> (Inmersión <i>GCB Journey</i> desde Párvulos 3a + <i>Phonics</i>/Math en inglés) ➔ Empalma con GCB (C1+IB) o SGS</td><td class="p-1.5 font-bold text-lime-400">$1,82M–$1,97M <span class="text-[10px] font-normal block">(Todo incluido c/ruta)</span></td><td class="p-1.5 font-bold text-lime-400">~$32,2M (15m Jardín) · <b>~$605,0M</b> (14a Ruta GCB Journey)</td></tr>
+              <tr class="bg-emerald-500/15 border-t-2 border-emerald-500/50"><td class="p-1.5 font-bold text-emerald-300">🏡 Jardín Infantil Campestre del Norte — JCN (<i>Grupo Nueva Inglaterra</i> · Cll. 180 # 67-80) <span class="px-1.5 py-0.5 rounded bg-emerald-400 text-slate-950 text-[10px] font-extrabold">🎉 MATRICULADA 2027</span></td><td class="p-1.5"><b>🟢 SÍ ES BILINGÜE</b> (Bilingüismo progresivo 1–6a + <b>Único jardín con PISCINA CLIMATIZADA PROPIA en 6.400 m²</b>) ➔ Empalma con CNI / Hontanar (C1+IB) o SGS (C1/C2)</td><td class="p-1.5 font-bold text-emerald-400">$1,80M s/ruta · <b>$2,05M c/ruta</b> (8am–2pm)<br/><span class="text-[10px] font-normal block">Tardes Campestres 4:30pm: $2,01M–$2,28M · Mat. $1,9M (hasta 1-dic) + Mat. $790k</span></td><td class="p-1.5 font-bold text-emerald-400">$32,38M s/ruta – <b>$36,13M c/ruta</b> (15m) · <b>~$508M</b> (14a Grupo Nueva Inglaterra)</td></tr>
             </tbody>
           </table>
         </div>
@@ -664,6 +708,8 @@
               <tr class="bg-rose-500/10"><td class="p-1.5 font-semibold text-rose-300">🦅 Colegio Abraham Lincoln</td><td class="p-1.5">🧠 Decisión familiar (Ambiente)</td><td class="p-1.5">Referencias de ambiente / carga académica muy pesada</td></tr>
               <tr class="bg-rose-500/10"><td class="p-1.5 font-semibold text-rose-300">🌸 Colegio Marymount Bogotá</td><td class="p-1.5">👧👦 Decisión familiar (Mixto)</td><td class="p-1.5">Solo femenino (la familia busca <b>colegio mixto</b>)</td></tr>
               <tr class="bg-rose-500/10"><td class="p-1.5 font-semibold text-rose-300">🇺🇸 Colegio Anglo Americano</td><td class="p-1.5">📚 Decisión familiar (Carga)</td><td class="p-1.5">Carga tradicional muy pesada (exámenes todos los martes / alto volumen de tareas)</td></tr>
+              <tr class="bg-slate-800/60"><td class="p-1.5 font-semibold text-slate-400">🌱 Jardín American Garden by GCB</td><td class="p-1.5">🏡 Etapa Jardín Cerrada</td><td class="p-1.5">Desactivado: Sara ya está <b>matriculada en el JCN</b> para Enero 2027</td></tr>
+              <tr class="bg-slate-800/60"><td class="p-1.5 font-semibold text-slate-400">🇺🇸 CAS Nursery (2027)</td><td class="p-1.5">🏡 Etapa Jardín Cerrada</td><td class="p-1.5">Desactivado: entra al JCN en Ene 2027 (CAS sigue activo como colegio grande desde 2028/2029)</td></tr>
             </tbody>
           </table>
           <div class="mt-3 p-2.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-[11px]"><b>🏛️ Ecosistema Completo "Grupo Educativo Nueva Inglaterra" (Continuidad Directa desde el Jardín JCN en Cll. 180):</b> El <b>🏡 Jardín Infantil Campestre del Norte — JCN (Calle 180 # 67-80, único con piscina climatizada propia)</b> es la puerta de entrada del <b>Grupo Educativo Nueva Inglaterra</b>, el cual agrupa en Calendario A (con modalidad de <b>"Plan Completo" que incluye pensión + alimentación + ruta escolar y $0 bono</b>): (1) <b>🏴󠁧󠁢󠁥󠁮󠁧󠁿 Colegio Nueva Inglaterra — NES</b> (Cll. 218 # 50-60 · <b>✅ ELEGIBLE: C1 IELTS + Cambridge ICE + Diploma IB · ICFES 353,1 A+ · $3,2M–$4,0M/mes todo incluido</b>), (2) <b>🌿 Gimnasio El Hontanar</b> (Cra. 7ª antes del peaje · <b>⛔ DESCARTADO por distancia</b>), (3) <b>🌲 Gimnasio Los Arrayanes</b> (Cll. 219 # 50-10 · ⛔ Inglés B2 · $2,62M–$3,24M/mes) y (4) <b>🏴󠁧󠁢󠁳󠁣󠁴󠁿 Gimnasio Nueva Escocia</b> (Km 19 Autonorte / Cra. 7ª · ⛔ Inglés B2 · $1,75M–$2,0M/mes). <i>(También hacen parte del conglomerado el Liceo La Sabana, el Colegio Santa Cristina de Toscana y el Jardín Crayola y Lápiz).</i></div>
@@ -672,7 +718,7 @@
             <div>• <b>1. 📍 EJE CALLE 170 / CALLE 180 (A 5–12 min de tu casa · 0% obras de la Av. Boyacá Norte Cll. 183–235):</b> <b>🌸 Colegio Marymount</b> (Cll. 169B · <b>⛔ DESCARTADO por ser solo femenino</b>), <b>🦅 Colegio Abraham Lincoln</b> (Cll. 170 · <b>⛔ DESCARTADO por carga/ambiente pesado</b>), <b>🏰⚔️ Hispanoamericano Conde Ansúrez</b> (Cra. 67 # 173A-80 a <b>2,2 km / 6 min · a 6 cuadras del JCN · 0% obras</b> · Cal. A ✅), <b>🏡 Jardín Campestre del Norte — JCN</b> (Cll. 180 # 67-80 a <b>2,8 km / 8 min</b> con piscina propia ✅), <b>🇺🇸 Colegio Anglo Americano</b> (Cll. 170 # 8-80 · <b>⛔ DESCARTADO por carga tradicional pesada</b>), <b>⚜️ Colegio De La Salle</b> (Cll. 180 # 11-11 a 7,2 km con piscina propia · ⛔ B2+/C1) y <b>🇬🇧 The English School</b> (Cll. 170 # 15-68 · ⛔ Presupuesto).</div>
             <div>• <b>2. 📍 VECINOS DEL CAS (Sector Calle 209 a Calle 222 / Vía Arrayanes / Casablanca Suba · A 6,5–7,8 km al norte):</b> <b>🇺🇸 CAS — Colombo Americano</b> (Cra. 73 # 214-53 · Cal. A ✅), <b>🦁 Colegio Bilingüe Clermont</b> (Tv. 80 # 213A-17, <b>a 1 cuadra del CAS</b> · Cal. B ✅), <b>👑 Colegio Bilingüe Buckingham</b> (Cra. 52 # 214-55, <b>sobre la misma Calle 214 del CAS</b> · Cal. B ✅), <b>⚜️🗽 Colegio San Viator Bilingüe Int.</b> (Autonorte # 209-51, <b>a 5 cuadras de la Cll. 214</b> · Cal. B ✅), <b>🏴󠁧󠁢󠁥󠁮󠁧󠁿 Colegio Nueva Inglaterra — NES</b> (Cll. 218 # 50-60 · Cal. A ✅), <b>🏛️ Richmond School</b> (Cra. 53 # 222-76 · Cal. B ✅) y <b>🌲 Gimnasio Los Arrayanes</b> (Cll. 219 # 50-10 · ⛔ B2).</div>
           </div>
-          <div class="mt-2 p-2.5 rounded-lg bg-amber-500/10 border border-amber-500/30 text-[11px]"><b>⚠️ Qué cambia en las estrategias de 2 a 4 años (Grid 15):</b> quedan <b>JCN, American Garden by GCB o CAS Nursery</b> como jardín, y el salto de agosto de 2028 sería a <b>Saint George’s (Opción A), Vermont o GCB</b> (Cal. B), o seguir en <b>CAS / pasar al Anglo Americano</b> (Cal. A). Si a algún descartado por inglés le piden una certificación escrita de que toda la promoción sale en C1, se puede reactivar.</div>
+          <div class="mt-2 p-2.5 rounded-lg bg-amber-500/10 border border-amber-500/30 text-[11px]"><b>🎉 Etapa de Jardín 100% Cerrada:</b> Sara ya está <b>matriculada en el JCN (Enero 2027)</b>, por lo que todos los demás jardines (American Garden, CAS Nursery, Dreams, Kids Town) quedan desactivados. Ahora la decisión es <b>cuántos años hará en el JCN (1 a 4 años)</b> y cuál de los <b>10 colegios mixtos elegibles</b> elegir para el salto.</div>
         </div>
       </div>
     </div>
@@ -5625,7 +5671,7 @@
     // ===================== FILTRO DE PRESUPUESTO (tope = SGS Opción A) =====================
     const DESCARTADOS_SIM = new Set(['anglo', 'nogales', 'helvetia', 'english', 'arrayanes', 'nuevaescocia', 'lasalle', 'liceo', 'kidstown', 'jcn', 'americangarden', 'hontanar', 'lincoln', 'marymount', 'angloamericano']);
     const GRUPO_NUEVA_INGLATERRA_IDS = new Set(['nuevainglaterra']);
-    const DESCARTADOS_PRE = new Set(['p_dreams', 'p_kidstown']);
+    const DESCARTADOS_PRE = new Set(['p_dreams', 'p_kidstown', 'p_americangarden', 'p_cas']);
     const DESCARTE_REGLAS = [
       { re: /^(Gimnasio\s+)?(El\s+)?Hontanar\b/i, txt: '⛔ DESCARTADO (Decisión familiar) · Demasiado lejos (Cra. 7ª)' },
       { re: /^(Colegio\s+)?Marymount\b/i, txt: '⛔ DESCARTADO (Decisión familiar) · Solo femenino (se busca colegio mixto)' },
@@ -5641,6 +5687,8 @@
       { re: /^(Colegio )?De La Salle/, txt: '⛔ DESCARTADO · Inglés de egreso B2+/C1 (C1 no garantizado)' },
       { re: /^Liceo Franc/, txt: '⛔ DESCARTADO · Inglés B2/C1 (3ra lengua) y al límite del presupuesto' },
       { re: /^((Jardín )?(Infantil )?Kids Town|Estrategia 6\b)/, txt: '⛔ DESCARTADO · Jardín no bilingüe (español + música bilingüe)' },
+      { re: /^((Jardín\s+)?(Infantil\s+)?American Garden\b|Ruta GCB Journey\b|Estrategia 5\b)/i, txt: '⛔ JARDÍN DESACTIVADO · Sara ya matriculada en JCN (Ene 2027)' },
+      { re: /^(Estrategia 1\b|CAS Nursery\b)/i, txt: '⛔ JARDÍN DESACTIVADO · Sara ya matriculada en JCN (Ene 2027)' },
       { re: /^(Dreams|Estrategia 2\b)/, txt: '⛔ DESCARTADO · Jardín no bilingüe (español + clases de inglés)' }
     ];
     function reglaDescarte(texto) {
@@ -5880,6 +5928,144 @@
       renderJcnSimulator();
     }
 
+    function renderJcnStayGuide(destObj, total2027, mat2, m2028_5m, year2PlusJcn, yrs) {
+      const cardsEl = document.getElementById('jcn-stay-cards');
+      const pillEl = document.getElementById('stay-guide-dest-pill');
+      if (!cardsEl) return;
+
+      const isB = destObj.calType === 'B';
+      const shortDest = destObj.name.split('(')[0].trim();
+      if (pillEl) {
+        pillEl.textContent = `Simulando salto hacia: ${shortDest} (${isB ? 'Calendario B · Ingreso Agosto' : 'Calendario A · Ingreso Febrero'})`;
+      }
+
+      const jBase = isB ? (total2027 + mat2 + (5 * m2028_5m)) : total2027;
+      const totBase = jBase + destObj.full14;
+
+      const scenarios = isB ? [
+        {
+          yrsVal: '1.5', label: '1,5 Años en JCN', period: 'Ene 2027 – Jun 2028',
+          grade: 'Prekínder (Ago 2028)', age: '4 años y 1 mes', adm: 'Sep–Nov 2027',
+          seats: '🟢 Máxima disponibilidad', seatsCls: 'text-emerald-400',
+          badge: '🎟️ MEJOR PARA ASEGURAR CUPO', badgeCls: 'bg-sky-400 text-slate-950',
+          rep: 0,
+          pros: 'Es el grado donde los colegios Cal. B top (SGS, Vermont, Buckingham, San Viator) abren más cupos nuevos.',
+          risk: 'Pagas los 14 años completos en el colegio grande (no aprovechas el ahorro del 2° año de preescolar en JCN).'
+        },
+        {
+          yrsVal: '2', label: '2,5 Años en JCN', period: 'Ene 2027 – Jun 2029',
+          grade: 'Kínder (Ago 2029)', age: '5 años y 1 mes', adm: 'Sep–Nov 2028',
+          seats: '🟡 Media (confirmar cupos)', seatsCls: 'text-amber-300',
+          badge: '⭐ PUNTO DULCE (AHORRO + MADUREZ)', badgeCls: 'bg-emerald-400 text-slate-950',
+          rep: 1,
+          pros: 'Sara entra más madura (5 años), disfruta piscina en JCN 1 año más y ahorras 1 año caro de Prekínder.',
+          risk: 'Menos cupos que en Prekínder en colegios muy demandados; conviene abrir proceso en Sep 2028.'
+        },
+        {
+          yrsVal: '3', label: '3,5 Años en JCN', period: 'Ene 2027 – Jun 2030',
+          grade: 'Transición (Ago 2030)', age: '6 años y 1 mes', adm: 'Sep–Nov 2029',
+          seats: '🟠 Limitada (depende de retiros)', seatsCls: 'text-orange-400',
+          badge: '💰 ALTO AHORRO ACUMULADO', badgeCls: 'bg-amber-400 text-slate-950',
+          rep: 2,
+          pros: 'Ahorro enorme (reemplazas PK + Kínder del colegio grande por 2 años más en JCN).',
+          risk: 'En Cal. B élite los cupos en Transición son pocos y Sara entra a un grupo que ya lleva 2 años unido.'
+        },
+        {
+          yrsVal: '4', label: '4,5 Años en JCN', period: 'Ene 2027 – Jun 2031',
+          grade: '1° Primaria (Ago 2031)', age: '7 años y 1 mes', adm: 'Sep–Nov 2030',
+          seats: '🔴 Escasa en Cal. B top', seatsCls: 'text-rose-400',
+          badge: '⚠️ NO RECOMENDADO EN CAL. B', badgeCls: 'bg-rose-500/80 text-white',
+          rep: 3,
+          pros: 'Máximo ahorro financiero posible.',
+          risk: 'Entra a 1° de 7 años cumplidos (un poco mayor) y con muy pocos cupos externos en Cal. B.'
+        }
+      ] : [
+        {
+          yrsVal: '1', label: '1 Año en JCN', period: 'Ene – Dic 2027 (Tots)',
+          grade: 'Prekínder (Feb 2028)', age: '3 años y 7 meses', adm: 'Ago–Oct 2027',
+          seats: '🟢 Máxima disponibilidad', seatsCls: 'text-emerald-400',
+          badge: '🎟️ SALTO TEMPRANO', badgeCls: 'bg-sky-400 text-slate-950',
+          rep: 0,
+          pros: 'Aseguras cupo en Prekínder de inmediato y hace todo el ciclo escolar desde los 3,6 años.',
+          risk: 'Todavía está muy pequeña (3a 7m) para rutas largas y pierdes el gran ahorro del 2° y 3° año en JCN.'
+        },
+        {
+          yrsVal: '2', label: '2 Años en JCN', period: '2027 Tots + 2028 Tikes',
+          grade: 'Kínder (Feb 2029)', age: '4 años y 7 meses', adm: 'Ago–Oct 2028',
+          seats: '🟢 Buena disponibilidad', seatsCls: 'text-emerald-400',
+          badge: '⭐ PUNTO DULCE RECOMENDADO', badgeCls: 'bg-emerald-400 text-slate-950',
+          rep: 1,
+          pros: 'Edad ideal (4a 7m) para dar el salto con autonomía, 2 años de piscina propia en JCN y ahorro neto muy alto.',
+          risk: 'Confirmar en 2028 que la tarifa base de entrada en Kínder no tenga recargo vs. Prekínder.'
+        },
+        {
+          yrsVal: '3', label: '3 Años en JCN', period: '2027–2029 (hasta Scholars)',
+          grade: 'Transición (Feb 2030)', age: '5 años y 7 meses', adm: 'Ago–Oct 2029',
+          seats: '🟡 Media (buena en NES / C. Ansúrez)', seatsCls: 'text-amber-300',
+          badge: '💰 MÁXIMO AHORRO EQUILIBRADO', badgeCls: 'bg-amber-400 text-slate-950',
+          rep: 2,
+          pros: 'Ahorras 2 años completos de preescolar caro (en el CAS baja casi $98M el costo del colegio!).',
+          risk: 'En el CAS hay que vigilar cupos en Transición; en NES (Grupo JCN) y Conde Ansúrez es mucho más viable.'
+        },
+        {
+          yrsVal: '4', label: '4 Años en JCN (Todo Preescolar)', period: '2027–2030 (hasta Kinder Adv.)',
+          grade: '1° Primaria (Feb 2031)', age: '6 años y 7 meses', adm: 'Ago–Oct 2030',
+          seats: '🟠 Limitada en CAS · Buena en NES', seatsCls: 'text-orange-400',
+          badge: '🏦 MÁXIMO AHORRO TOTAL', badgeCls: 'bg-violet-400 text-slate-950',
+          rep: 3,
+          pros: 'Aprovechas todo el preescolar bilingüe del JCN y reduces el colegio grande a solo 11 años (1° a 11°).',
+          risk: 'En CAS los cupos externos en 1° Primaria son escasos y llega a un grupo ya formado.'
+        }
+      ];
+
+      cardsEl.innerHTML = scenarios.map(sc => {
+        const jCost = jBase + (sc.rep * year2PlusJcn);
+        let savedPre = sc.rep * destObj.annualPre;
+        if (destObj.exactPreYears) {
+          savedPre = 0;
+          for (let i = 0; i < sc.rep; i++) savedPre += (destObj.exactPreYears[i] || destObj.annualPre);
+        }
+        const schoolRem = destObj.full14 - savedPre;
+        const totCombo = jCost + schoolRem;
+        const netSaveVsFirst = totBase - totCombo;
+        const isCurrent = Math.round(yrs) === Math.round(parseFloat(sc.yrsVal));
+        const borderCls = isCurrent
+          ? 'border-emerald-400 bg-emerald-950/40 ring-2 ring-emerald-400/35'
+          : (sc.rep === 1 ? 'border-emerald-500/45 bg-slate-900/90 hover:border-emerald-400' : 'border-slate-700/80 bg-slate-900/80 hover:border-sky-400/60');
+
+        return `
+          <div onclick="document.getElementById('jcn-years-select').value='${sc.yrsVal}'; setJcnConfig('jcnYears','${sc.yrsVal}');"
+               class="cursor-pointer p-3.5 rounded-2xl border ${borderCls} transition-all flex flex-col justify-between space-y-2">
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-1">
+                <span class="px-2 py-0.5 rounded-full text-[9.5px] font-black ${sc.badgeCls}">${sc.badge}</span>
+                ${isCurrent ? '<span class="text-[10px] font-bold text-emerald-300">✓ Activo</span>' : ''}
+              </div>
+              <div class="font-extrabold text-sm text-white">${sc.label} <span class="text-[11px] font-normal text-slate-400">(${sc.period})</span></div>
+              <div class="p-2 rounded-xl bg-slate-950/70 border border-slate-800 space-y-0.5 text-[11px]">
+                <div>🎓 <b>Entra a:</b> <span class="text-sky-300 font-bold">${sc.grade}</span> (${sc.age})</div>
+                <div>🗓️ <b>Admisiones:</b> <span class="text-slate-200">${sc.adm}</span></div>
+                <div>🎟️ <b>Cupos:</b> <span class="font-semibold ${sc.seatsCls}">${sc.seats}</span></div>
+              </div>
+              <div class="text-[11px] text-slate-300 leading-snug"><b class="text-emerald-400">👍 A favor:</b> ${sc.pros}</div>
+              <div class="text-[11px] text-slate-400 leading-snug"><b class="text-amber-300">⚠️ Ojo:</b> ${sc.risk}</div>
+            </div>
+            <div class="pt-2 border-t border-slate-800 flex items-center justify-between text-[11px]">
+              <div>
+                <div class="text-slate-400">Solo Colegio (${14 - sc.rep}a): <b class="text-sky-300">$${schoolRem.toFixed(1).replace('.', ',')}M</b></div>
+                <div class="text-white font-bold">Total JCN + Col: $${totCombo.toFixed(1).replace('.', ',')}M</div>
+              </div>
+              <div class="text-right">
+                ${sc.rep === 0
+                  ? '<span class="text-[10px] text-slate-400 font-semibold">Escenario base</span>'
+                  : `<span class="px-2 py-0.5 rounded-lg bg-emerald-500/20 text-emerald-300 font-black">-$${netSaveVsFirst.toFixed(1).replace('.', ',')}M</span><span class="block text-[9.5px] text-emerald-400">ahorro neto</span>`}
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
     function renderJcnSimulator() {
       const rKey = jcnState.route;
       const mat1 = jcnState.early ? (1.90 + 0.79) : (2.60 + 0.79); // $2.69M or $3.39M
@@ -6085,6 +6271,7 @@
 
       // Renderizar Tabla Maestra de TODOS los 10 Colegios Elegibles (Mixtos) (Saint George's, CAS y demás)
       const elAllMatrix = document.getElementById('jcn-all-schools-matrix');
+      renderJcnStayGuide(destObj, total2027, mat2, m2028_5m, year2PlusJcn, yrs);
       renderCostRanking(total2027, mat2, m2028_5m, year2PlusJcn, yrs);
 
       if (elAllMatrix) {
