@@ -641,8 +641,9 @@
 
       <!-- Leyenda visual rápida -->
       <div class="flex flex-wrap items-center gap-2 text-[10.5px] text-slate-400 pt-0.5">
-        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-sky-400"></span><b>Inglés al graduarse</b></span>
-        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-violet-400"></span><b>Certificaciones Internacionales e Idiomas</b></span>
+        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-sky-400"></span><b>Inglés C1 (Evidencia)</b></span>
+        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-pink-400"></span><b>Felicidad y Carga de Tareas</b></span>
+        <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-violet-400"></span><b>Certificaciones e Idiomas</b></span>
         <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-slate-500"></span><b>Calendario · Distancia · Bono</b></span>
       </div>
 
@@ -5760,16 +5761,16 @@
     const jcnState = { sched: 'hibrido', route: 'completa', early: true, dest: 'cas_alm', jcnYears: '2' };
     const costRankState = { mode: 'combo', asc: true };
     const COST_RANK_META = {
-      condeansurez:   { monthly: 2.95, eng: '🟠 B2–C1 · Cambridge (Pedir % C1)', certs: '🏅 Cambridge Int. & Early Years · EFQM · 🇫🇷 Francés', log: 'Cal. A · 2,2 km (6 min · 0% obras) · $0 bono' },
-      cni:            { monthly: 3.60, eng: '🟢 C1 Oficial · IELTS 11° (Web)',   certs: '🌐 Diploma IB · 🏅 Cambridge ICE · 🇫🇷 Francés',       log: 'Cal. A (Grupo JCN) · 6,8 km · $0 bono' },
-      richmond:       { monthly: 3.75, eng: '🟡 B2–C1 · TOEFL (Pedir % C1)',     certs: '🇺🇸 Cognia (US High School Diploma) · GPTS',           log: 'Cal. B · 7,4 km · $0 bono' },
-      sanviator:      { monthly: 4.35, eng: '🟠 B2–C1 · IB (Sin exam. C1 web)',  certs: '🌐 3 Programas IB · EFQM 5★ · GPTS · 🇫🇷 Francés',    log: 'Cal. B (Vecino CAS) · 6,4 km · $0 bono' },
-      clermont:       { monthly: 4.40, eng: '🟡 B2–C1 · IGCSE + TOEFL 11°',      certs: '🏅 Cambridge IGCSE · GPTS · 🇫🇷 Francés · EFQM',       log: 'Cal. B (1 cuadra CAS) · 6,7 km · $0 bono' },
-      gcb:            { monthly: 4.45, eng: '🟡 B2–C1 · IGCSE + IB (Verif. %)',  certs: '🌐 Diploma IB · 🏅 Cambridge · EFQM 6💎',             log: 'Cal. B · 8,5 km (Guaymaral) · $0 bono' },
-      buckingham:     { monthly: 4.65, eng: '🟢 B2/C1 · Exam. Cambridge Oblig.', certs: '🌐 3 Programas IB · 🌍 CIS · 🇫🇮 HEI · 🇫🇷 DELF',      log: 'Cal. B (Cll. 214 CAS) · 6,6 km' },
-      cas_alm:        { monthly: 4.46, eng: '🟢 C1 Reportado · IB + ICE ($0)',   certs: '🌐 Diploma IB · 🏅 Cambridge ICE · EFQM 6★ · GPTS',   log: 'Cal. A · 6,8 km · Con Almuerzo · $0 bono' },
-      vermont:        { monthly: 4.80, eng: '🟡 B2–C1 · Inmersión + IB',         certs: '🌐 Diploma IB · 🇨🇳 Mandarín HSK · EFQM',              log: 'Cal. B · 5,5 km · 8:00 a.m. · $0 bono' },
-      sgs:            { monthly: 4.91, eng: '🟢 C1/C2 · IGCSE + AS/A-Levels',    certs: '🏅 Cambridge A-Levels · EFQM 5★ · GPTS · CADI',       log: 'Cal. B · 3,1 km (0% obras) · Bono $20M' }
+      condeansurez:   { monthly: 2.95, eng: '🟠 B2–C1 · Cambridge (Pedir % C1)', happy: '🟢 Clima docente >4,5/5 · Disciplina positiva · 6 min', certs: '🏅 Cambridge Int. & Early Years · EFQM · 🇫🇷 Francés', log: 'Cal. A · 2,2 km · $0 bono' },
+      cni:            { monthly: 3.60, eng: '🟢 C1 Oficial · IELTS 11° (Web)',   happy: '🟡 Proyectos ABP · Verificar clima adm. con papás JCN', certs: '🌐 Diploma IB · 🏅 Cambridge ICE · 🇫🇷 Francés',       log: 'Cal. A (Grupo JCN) · 6,8 km · $0 bono' },
+      richmond:       { monthly: 3.75, eng: '🟡 B2–C1 · TOEFL (Pedir % C1)',     happy: '🟢 Great Place to Study · Tareas dosificadas',          certs: '🇺🇸 Cognia (US High School Diploma)',                  log: 'Cal. B · 7,4 km · $0 bono' },
+      sanviator:      { monthly: 4.35, eng: '🟠 B2–C1 · IB (Sin exam. C1 web)',  happy: '🟢 Great Place to Study · Aprender haciendo',           certs: '🌐 3 Programas IB · EFQM 5★ · 🇫🇷 Francés',           log: 'Cal. B (Vecino CAS) · 6,4 km · $0 bono' },
+      clermont:       { monthly: 4.40, eng: '🟡 B2–C1 · IGCSE + TOEFL 11°',      happy: '🟢 Great Place to Study · "Aprendiendo felices"',       certs: '🏅 Cambridge IGCSE · 🇫🇷 Francés · EFQM',             log: 'Cal. B (1 cuadra CAS) · 6,7 km · $0 bono' },
+      gcb:            { monthly: 4.45, eng: '🟡 B2–C1 · IGCSE + IB (Verif. %)',  happy: '🟡 GCB Cuida · Ambiente más competitivo + ruta 8,5 km', certs: '🌐 Diploma IB · 🏅 Cambridge · EFQM 6💎',             log: 'Cal. B · 8,5 km · $0 bono' },
+      buckingham:     { monthly: 4.65, eng: '🟢 B2/C1 · Exam. Cambridge Oblig.', happy: '🟢 Finlandés HEI (infancia feliz) · 🟡 IB exigente',    certs: '🌐 3 Programas IB · 🌍 CIS · 🇫🇷 DELF',               log: 'Cal. B (Cll. 214 CAS) · 6,6 km' },
+      cas_alm:        { monthly: 4.46, eng: '🟢 C1 Reportado · IB + ICE ($0)',   happy: '🟢 Great Place to Study · Playful Learning · Vie 2:30', certs: '🌐 Diploma IB · 🏅 Cambridge ICE · EFQM 6★',          log: 'Cal. A · 6,8 km · Con Almuerzo · $0 bono' },
+      vermont:        { monthly: 4.80, eng: '🟡 B2–C1 · Inmersión + IB',         happy: '🟡 Entra 8:00 a.m. · 0 tareas en CPA (IB+Mandarín)',    certs: '🌐 Diploma IB · 🇨🇳 Mandarín HSK · EFQM',              log: 'Cal. B · 5,5 km · $0 bono' },
+      sgs:            { monthly: 4.91, eng: '🟢 C1/C2 · IGCSE + AS/A-Levels',    happy: '🟢 GPTS · Tareas opcionales · CADI (⚠️ ruta 6:15 a.m.)',certs: '🏅 Cambridge A-Levels · EFQM 5★ · +45 clubes $0',     log: 'Cal. B · 3,1 km · Bono $20M' }
     };
 
     function setCostRankMode(m) {
@@ -5879,9 +5880,10 @@
               </div>
             </div>
 
-            <!-- 3 Chips Armoniosos: Inglés + Certificaciones + Logística -->
+            <!-- 4 Chips Armoniosos: Inglés C1 + Felicidad/Tareas + Certificaciones + Logística -->
             <div class="flex flex-wrap items-center gap-1.5 mt-2 mb-2">
               <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-sky-500/15 border border-sky-500/30 text-[10.5px] font-semibold text-sky-300">🗣️ ${it.meta.eng}</span>
+              <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-pink-500/15 border border-pink-500/30 text-[10.5px] font-semibold text-pink-200">😊 ${it.meta.happy || ''}</span>
               <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-violet-500/15 border border-violet-500/30 text-[10.5px] font-semibold text-violet-300">${it.meta.certs}</span>
               <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-800/90 border border-slate-700/80 text-[10px] text-slate-300">📍 ${it.meta.log}</span>
             </div>
