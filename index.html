@@ -82,11 +82,18 @@
     body.modo-compacto #filtro-notas-largas {
       display: none !important;
     }
-    body.modo-compacto .aspect-section .grid > div > div:not(.font-bold):not(.flex):not(.inline-block) {
+    body.modo-compacto .aspect-section:not([data-cat="g1"]) .grid > div > div:not(.font-bold):not(.flex):not(.inline-block) {
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
+    }
+    @keyframes feeCardPulse {
+      0%, 30% { box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.85), 0 0 24px rgba(16, 185, 129, 0.45); }
+      100% { box-shadow: none; }
+    }
+    .fee-card-highlight {
+      animation: feeCardPulse 2.4s ease-out;
     }
     body.modo-compacto .aspect-section .grid > div:hover > div {
       -webkit-line-clamp: unset !important;
@@ -733,7 +740,7 @@
       
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
         <!-- SGS OPCION A -->
-        <div class="p-3.5 rounded-xl border-2 border-emerald-500/50 bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-sgs" class="p-3.5 rounded-xl border-2 border-emerald-500/50 bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-emerald-500">🇬🇧 1A. SGS — Opción A (Con Anticipo $20M)</div>
           <div class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-500 font-semibold inline-block">✅ 100% Verificado (Afiche Prekínder Junio 2027)</div>
           <div>• <b>Formulario Inscripción Admisión:</b> <b>$200.000 por familia</b> (Único pago) (✅)</div>
@@ -769,7 +776,7 @@
         </div>
 
         <!-- VERMONT -->
-        <div class="p-3.5 rounded-xl border border-[var(--border)] bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-vermont" class="p-3.5 rounded-xl border border-[var(--border)] bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-sky-500">🌎 2. Gimnasio Vermont</div>
           <div class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-400 font-semibold inline-block">✅ GuíaColegio 2026–2027 / Los Mejores Colegios</div>
           <div>• <b>Régimen y Contacto Oficial:</b> Libertad Regulada (PBX 601 518 5757 · Cll. 195 # 54-75) (✅)</div>
@@ -785,7 +792,7 @@
         </div>
 
         <!-- CAS -->
-        <div class="p-3.5 rounded-xl border-2 border-amber-500/50 bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-cas_alm" class="p-3.5 rounded-xl border-2 border-amber-500/50 bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-amber-500">🇺🇸 3. CAS Preschool (Tarifa Oficial 2027)</div>
           <div class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-500 font-semibold inline-block">✅ 100% Verificado (Afiche Oficial CAS 2027)</div>
           <div>• <b>Formulario / Bono ingreso:</b> $200.000 (Wompi) · <b>Bono: $0</b> (✅)</div>
@@ -926,7 +933,7 @@
         </div>
 
         <!-- RICHMOND SCHOOL -->
-        <div class="p-3.5 rounded-xl border-2 border-indigo-500/50 bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-richmond" class="p-3.5 rounded-xl border-2 border-indigo-500/50 bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-indigo-400">🏛️ 10. Richmond School (Colegio Bilingüe Richmond)</div>
           <div class="px-2 py-0.5 rounded bg-indigo-500/15 text-indigo-400 font-semibold inline-block">✅ Los Mejores Colegios / GuíaColegio + Convenio Compensar</div>
           <div>• <b>Bono y Beneficios Oficiales:</b> <b>$0 bono obligatorio</b> · Maneja opción de <b>Pago Anticipado</b> (reduce pensión mensual en <i>guiacolegio.com</i>) y <b>Convenio Oficial Compensar (`compensar.com`)</b> con descuento en la matrícula del 1er año (✅).</div>
@@ -1029,7 +1036,7 @@
         </div>
 
         <!-- 17. COLEGIO NUEVA INGLATERRA (NES — GRUPO EDUCATIVO NUEVA INGLATERRA) -->
-        <div class="p-3.5 rounded-xl border-2 border-emerald-500/70 bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-cni" class="p-3.5 rounded-xl border-2 border-emerald-500/70 bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-emerald-400">🏴󠁧󠁢󠁥󠁮󠁧󠁿 17. Colegio Nueva Inglaterra (NES — Grupo Nueva Inglaterra)</div>
           <div class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 font-semibold inline-block">✅ ELEGIBLE · GuíaColegio / colegionuevainglaterra.edu.co · Cal. A</div>
           <div>• <b>Vínculo con JCN:</b> Colegio insignia del <b>Grupo Educativo Nueva Inglaterra</b> en <b>Calle 218 # 50-60 (Suba)</b>; continuidad directa desde el <b>Jardín Campestre del Norte (JCN)</b> en el mismo Calendario A (✅).</div>
@@ -1125,7 +1132,7 @@
         </div>
 
         <!-- 24. COLEGIO BILINGÜE BUCKINGHAM (VECINO DEL CAS EN LA MISMA CALLE 214: CRA. 52 # 214-55) -->
-        <div class="p-3.5 rounded-xl border-2 border-purple-500/70 bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-buckingham" class="p-3.5 rounded-xl border-2 border-purple-500/70 bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-purple-400">👑 24. Colegio Bilingüe Buckingham (Vecino del CAS · Cra. 52 # 214-55)</div>
           <div class="px-2 py-0.5 rounded bg-purple-500/15 text-purple-300 font-semibold inline-block">✅ ELEGIBLE · GuíaColegio / cbk.edu.co · Cal. B · Misma Cll. 214 del CAS</div>
           <div>• <b>Ubicación (Vecino del CAS):</b> <b>Carrera 52 # 214-55 (Casablanca, Suba)</b>, sobre la <b>misma Calle 214 del CAS</b> (~6,8 km al norte) (✅).</div>
@@ -1151,7 +1158,7 @@
         </div>
 
         <!-- 26. COLEGIO BILINGÜE CLERMONT (A 1 CUADRA DEL CAS EN VÍA ARRAYANES: TV. 80 # 213A-17) -->
-        <div class="p-3.5 rounded-xl border-2 border-amber-500/70 bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-clermont" class="p-3.5 rounded-xl border-2 border-amber-500/70 bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-amber-400">🦁 26. Colegio Bilingüe Clermont (A 1 Cuadra del CAS · Tv. 80 # 213A-17)</div>
           <div class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 font-semibold inline-block">✅ ELEGIBLE · GuíaColegio / clermont.edu.co · Cal. B · Desde Nursery</div>
           <div>• <b>Ubicación (Pegado al CAS en Vía Arrayanes):</b> <b>Transversal 80 # 213A-17 (antes Cra. 73 # 213A-51)</b>, literalmente a <b>1 cuadra del CAS (Cra. 73 # 214-53)</b> (~6,7 km de tu casa) (✅).</div>
@@ -1163,7 +1170,7 @@
         </div>
 
         <!-- 27. COLEGIO BILINGÜE HISPANOAMERICANO CONDE ANSÚREZ (SAN JOSÉ DE BAVARIA: CRA. 67 # 173A-80) -->
-        <div class="p-3.5 rounded-xl border-2 border-cyan-500/70 bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-condeansurez" class="p-3.5 rounded-xl border-2 border-cyan-500/70 bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-cyan-400">🏰⚔️ 27. Colegio Bilingüe Hispanoamericano Conde Ansúrez (Cra. 67 # 173A-80)</div>
           <div class="px-2 py-0.5 rounded bg-cyan-500/15 text-cyan-300 font-semibold inline-block">✅ ELEGIBLE · hispanoamericano.edu.co / GuíaColegio / Edtools · Cal. A · Mixto · Laico</div>
           <div>• <b>Ubicación Privilegiada (0% Obras Boyacá Norte):</b> <b>Carrera 67 # 173A-80 (San José de Bavaria)</b> — a solo <b>2,2 km / 6 minutos de tu edificio</b> y a <b>6 cuadras del JCN (Cll. 180 # 67-80)</b> sobre la misma Cra. 67 (✅).</div>
@@ -1175,19 +1182,133 @@
         </div>
 
         <!-- 28. COLEGIO GRAN BRETAÑA — CGB (TARIFA OFICIAL PDF 2025–2026 · CRA. 51 # 215-20) -->
-        <div class="p-3.5 rounded-xl border-2 border-fuchsia-500/70 bg-[var(--background)] space-y-1.5">
+        <div id="fee-card-cgb" class="p-3.5 rounded-xl border-2 border-fuchsia-500/70 bg-[var(--background)] space-y-1.5">
           <div class="font-bold text-sm text-fuchsia-400">🇬🇧🌍 28. Colegio Gran Bretaña — CGB (Cra. 51 # 215-20 · Excepción Élite)</div>
-          <div class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 font-semibold inline-block">✅ 100% VERIFICADO (PDF Oficial School Fees E 25_26.pdf · cgb.edu.co)</div>
+          <div class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 font-semibold inline-block">✅ 100% VERIFICADO (7 Páginas PDF Oficial School Fees E 25_26.pdf · cgb.edu.co)</div>
+          <div class="p-2 rounded-lg bg-fuchsia-500/10 border border-fuchsia-500/35 text-[11px] text-fuchsia-200">
+            💡 <b>¿Por qué al abrir el link parece de ~$3,36M–$4,45M/mes?</b> Porque el PDF incrustado tiene <b>7 páginas</b> y la <b>Pág. 1</b> (la única visible antes de hacer scroll dentro del visor PDF) es solo <b><i>Nursery</i> (3 años: Pensión $3.361.334 / Total c/ruta $4.453.116)</b>. Al bajar a las <b>Págs. 2–6 (<i>Reception</i> [4a = Prekínder] a <i>Year 8</i>)</b>, la <b>sola pensión se duplica a $6.352.768 – $6.722.669/mes</b> (y en Pág. 7 <i>Year 9–13</i> la pensión pura es $5.669.009 + Almuerzo aparte $790.561). Ver tabla completa de las 7 páginas justo abajo ↓
+          </div>
           <div>• <b>Formulario + Cuota Única de Admisión (<i>One-Time Entrance Fee</i>):</b> Formulario <b>$210.000 (USD $75)</b> · Bono único: <b>USD $8.000 (~$33,6M COP)</b> en Preescolar bajando a USD $2.000 en Year 13 <i>(reembolsable 100% &lt;1 sem, 66% &lt;1 año, 33% &lt;3 sem, 0% tras 3 sem)</i> (✅).</div>
           <div>• <b>Pagos Anuales / Matrícula (Reception a Year 13):</b> <b>$8.885.590 a $9.939.280/año</b> (Matrícula $5,67M–$6,72M + Materiales $1,56M + Alquiler libros $1,04M + Seguro $112k + Carné $32k + PTA/Anuario opc.) (✅).</div>
-          <div>• <b>Mensualidad 10m (Sep–Jun, incl. Ruta $844.978 + Sistema $246.804):</b><br/>
-            — <b>Nursery: $4.453.116/mes</b> ($51,11M/año) · <b>Reception y Year 1: $7.814.452/mes</b> (<b>$88.083.798/año</b>)<br/>
-            — <b>Year 2: $7.729.533/mes</b> ($87,15M/año) · <b>Year 3: $7.527.112/mes</b> ($84,92M/año)<br/>
-            — <b>Year 4–8: $7.444.550/mes</b> ($84,01M/año) · <b>Year 9–13 (incl. almuerzo $790.561): $7.551.351/mes</b> ($84,40M/año) (✅).</div>
+          <div>• <b>Mensualidad 10m (Sep–Jun · Pensión pura vs. Total c/Ruta $844.978 + Sistema $246.804):</b><br/>
+            — <b>Pág. 1 Nursery (3a):</b> Pensión <b>$3.361.334</b> ➔ Total c/ruta <b>$4.453.116/mes</b> ($51,11M/año)<br/>
+            — <b>Págs. 2–3 Reception (4a) y Year 1 (5a):</b> Pensión <b>$6.722.669</b> ➔ Sin ruta <b>$6.969.473</b> | Con ruta <b>$7.814.452/mes</b> (<b>$88,08M/año</b>)<br/>
+            — <b>Pág. 4 Year 2 (6a):</b> Pensión <b>$6.637.751</b> ➔ Con ruta <b>$7.729.533/mes</b> ($87,15M/año)<br/>
+            — <b>Pág. 5 Year 3 (7a):</b> Pensión <b>$6.435.330</b> ➔ Con ruta <b>$7.527.112/mes</b> ($84,92M/año)<br/>
+            — <b>Pág. 6 Year 4–8 (2°–6°):</b> Pensión <b>$6.352.768</b> ➔ Con ruta <b>$7.444.550/mes</b> ($84,01M/año)<br/>
+            — <b>Pág. 7 Year 9–13 (7°–11°):</b> Pensión <b>$5.669.009</b> + Almuerzo <b>$790.561</b> ➔ Con ruta <b>$7.551.351/mes</b> ($84,40M/año) (✅).</div>
           <div>• <b>Exámenes aparte:</b> IGCSE en Y11 (<b>USD $900–$2.000</b>) + IB en Y13 (<b>~USD $1.100</b>) (✅).</div>
-          <div class="pt-2 border-t border-[var(--border)] font-bold text-sm flex justify-between"><span>Total Mes (Reception–Y13):</span><span class="text-fuchsia-400">$7.444.550 – $7.814.452</span></div>
+          <div class="pt-2 border-t border-[var(--border)] font-bold text-sm flex justify-between"><span>Total Mes (Reception–Y13 c/ruta):</span><span class="text-fuchsia-400">$7.444.550 – $7.814.452</span></div>
           <div>• <b>Total 14 Años (Reception a Year 13 + Bono USD $8k):</b> <b>~$1.223.900.000 COP</b> (+$429M sobre SGS; <b>baja ~$88,1M por cada año de preescolar que Sara haga en el JCN!</b>).</div>
         </div>
+      </div>
+
+      <!-- Sub-tabla Oficial de las 7 Páginas del PDF del Colegio Gran Bretaña (School Fees E 25_26.pdf) -->
+      <div id="cgb-pdf-7pages-table" class="p-4 rounded-xl border-2 border-fuchsia-500/45 bg-[var(--background)] overflow-x-auto space-y-2.5">
+        <div class="font-bold text-sm text-fuchsia-400">🇬🇧🌍 Radiografía Oficial de las 7 Páginas del PDF del Colegio Gran Bretaña (<i>School Fees E 25_26.pdf</i> — Sep a Jun, 10 meses) [✅ 100% VERIFICADO]</div>
+        <div class="text-xs text-[var(--muted-foreground)]">
+          • <b>¿Por qué confunde el visor de Google Sites?</b> Porque muestra de entrada la <b>Página 1 (<i>Nursery</i>, 3 años = $3.361.334 de pensión / $4.453.116 total mes)</b>, un grado que Sara <b>ya no haría allí porque está matriculada en el JCN</b>. Desde <b><i>Reception</i> (4 años = Prekínder, Página 2)</b> la pensión salta al doble (<b>$6.722.669/mes solo pensión</b>).<br/>
+          • <b>Pagos Anuales (<i>Once a Year / Registration</i>):</b> Incluyen Matrícula (igual a 1 mes de pensión) + Materiales ($1.565.522) + Alquiler de libros ($1.043.682) + Carné x3 ($32.427) + Seguro anual ($112.256) + PTA opcional ($155.354) + Anuario opcional ($307.407). Además, al ingresar por primera vez se paga el <b><i>One-Time Entrance Fee</i> (USD $8.000 ≈ $33,6M COP en Preescolar)</b>.
+        </div>
+        <table class="w-full text-left border-collapse text-xs">
+          <thead>
+            <tr class="border-b border-[var(--border)] text-fuchsia-300">
+              <th class="p-2 font-bold">Pág. PDF y Nivel Británico (Equiv. Col.)</th>
+              <th class="p-2 font-bold">Subtotal Anual (Matrícula + Libros/Mat.)</th>
+              <th class="p-2 font-bold text-amber-300">Pensión Pura (<i>Tuition Fee</i>)</th>
+              <th class="p-2 font-bold">Almuerzo (<i>Lunch &amp; Snack</i>)</th>
+              <th class="p-2 font-bold">Sistema (<i>Mgmt System</i>)</th>
+              <th class="p-2 font-bold text-sky-300">Total Mes SIN Ruta</th>
+              <th class="p-2 font-bold">Ruta Opcional (<i>Transport</i>)</th>
+              <th class="p-2 font-bold text-fuchsia-400">Total Mes CON Ruta (10m)</th>
+              <th class="p-2 font-bold text-emerald-400">Total Año Escolar (PDF)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border)]">
+            <tr class="bg-slate-800/35 text-slate-300">
+              <td class="p-1.5 font-semibold">Pág. 1 · <b>Nursery</b> (3 años — <i>lo hace en JCN</i>)</td>
+              <td class="p-1.5">$6.577.964</td>
+              <td class="p-1.5 font-bold text-amber-300">$3.361.334</td>
+              <td class="p-1.5">N/A</td>
+              <td class="p-1.5">$246.804</td>
+              <td class="p-1.5 font-semibold text-sky-300">$3.608.138</td>
+              <td class="p-1.5">$844.978</td>
+              <td class="p-1.5 font-bold text-emerald-400">$4.453.116</td>
+              <td class="p-1.5 font-bold">$51.109.129</td>
+            </tr>
+            <tr>
+              <td class="p-1.5 font-bold text-fuchsia-300">Pág. 2 · <b>Reception</b> (4 años = Prekínder)</td>
+              <td class="p-1.5">$9.939.280</td>
+              <td class="p-1.5 font-bold text-amber-300">$6.722.669</td>
+              <td class="p-1.5">N/A</td>
+              <td class="p-1.5">$246.804</td>
+              <td class="p-1.5 font-semibold text-sky-300">$6.969.473</td>
+              <td class="p-1.5">$844.978</td>
+              <td class="p-1.5 font-bold text-fuchsia-400">$7.814.452</td>
+              <td class="p-1.5 font-bold">$88.083.798</td>
+            </tr>
+            <tr>
+              <td class="p-1.5 font-bold text-fuchsia-300">Pág. 3 · <b>Year 1</b> (5 años = Kínder)</td>
+              <td class="p-1.5">$9.939.280</td>
+              <td class="p-1.5 font-bold text-amber-300">$6.722.669</td>
+              <td class="p-1.5">N/A</td>
+              <td class="p-1.5">$246.804</td>
+              <td class="p-1.5 font-semibold text-sky-300">$6.969.473</td>
+              <td class="p-1.5">$844.978</td>
+              <td class="p-1.5 font-bold text-fuchsia-400">$7.814.452</td>
+              <td class="p-1.5 font-bold">$88.083.798</td>
+            </tr>
+            <tr>
+              <td class="p-1.5 font-semibold">Pág. 4 · <b>Year 2</b> (6 años = Transición)</td>
+              <td class="p-1.5">$9.854.362</td>
+              <td class="p-1.5 font-bold text-amber-300">$6.637.751</td>
+              <td class="p-1.5">N/A</td>
+              <td class="p-1.5">$246.804</td>
+              <td class="p-1.5 font-semibold text-sky-300">$6.884.555</td>
+              <td class="p-1.5">$844.978</td>
+              <td class="p-1.5 font-bold text-fuchsia-400">$7.729.533</td>
+              <td class="p-1.5 font-bold">$87.149.693</td>
+            </tr>
+            <tr>
+              <td class="p-1.5 font-semibold">Pág. 5 · <b>Year 3</b> (7 años = 1° Primaria)</td>
+              <td class="p-1.5">$9.651.944</td>
+              <td class="p-1.5 font-bold text-amber-300">$6.435.330</td>
+              <td class="p-1.5">N/A</td>
+              <td class="p-1.5">$246.804</td>
+              <td class="p-1.5 font-semibold text-sky-300">$6.682.134</td>
+              <td class="p-1.5">$844.978</td>
+              <td class="p-1.5 font-bold text-fuchsia-400">$7.527.112</td>
+              <td class="p-1.5 font-bold">$84.923.069</td>
+            </tr>
+            <tr>
+              <td class="p-1.5 font-semibold">Pág. 6 · <b>Year 4 a Year 8</b> (2° a 6° · 5 años)</td>
+              <td class="p-1.5">$9.569.346 / año</td>
+              <td class="p-1.5 font-bold text-amber-300">$6.352.768</td>
+              <td class="p-1.5">N/A</td>
+              <td class="p-1.5">$246.804</td>
+              <td class="p-1.5 font-semibold text-sky-300">$6.599.572</td>
+              <td class="p-1.5">$844.978</td>
+              <td class="p-1.5 font-bold text-fuchsia-400">$7.444.550</td>
+              <td class="p-1.5 font-bold">$84.014.841 / año</td>
+            </tr>
+            <tr>
+              <td class="p-1.5 font-semibold">Pág. 7 · <b>Year 9 a Year 13</b> (7° a 11°/12° · 5 años)</td>
+              <td class="p-1.5">$8.885.590 / año</td>
+              <td class="p-1.5 font-bold text-amber-300">$5.669.009</td>
+              <td class="p-1.5 font-semibold text-amber-200">$790.561</td>
+              <td class="p-1.5">$246.804</td>
+              <td class="p-1.5 font-semibold text-sky-300">$6.706.374</td>
+              <td class="p-1.5">$844.978</td>
+              <td class="p-1.5 font-bold text-fuchsia-400">$7.551.351</td>
+              <td class="p-1.5 font-bold">$84.399.104 / año</td>
+            </tr>
+            <tr class="bg-fuchsia-500/15 font-bold">
+              <td class="p-2" colspan="5">TOTAL 14 GRADOS (Reception a Year 13) + Bono Único Ingreso Preescolar USD $8.000 (~$33,6M)</td>
+              <td class="p-2 text-sky-300" colspan="2">Sin Ruta (14a): ~$1.105,6M</td>
+              <td class="p-2 text-fuchsia-300" colspan="2">Con Ruta (14a): <b>$1.223.909.083 COP</b> (Baja ~$88,1M por cada año extra en JCN)</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
 
       <!-- Sub-tabla: Radiografía Año a Año Opción A vs Opción B en Saint George's -->
@@ -1520,12 +1641,12 @@
       </div>
     </div>
 
-    <!-- 🧭 ÍNDICE RÁPIDO Y CONTROL ARMONIOSO DE GRIDS (1B AL 16) -->
+    <!-- 🧭 ÍNDICE RÁPIDO Y CONTROL ARMONIOSO DE GRIDS (1 AL 16) -->
     <div id="grids-nav-bar" class="bg-slate-900/95 border border-sky-500/30 rounded-2xl p-4 shadow-lg space-y-3">
       <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
         <div>
-          <h3 class="text-sm sm:text-base font-extrabold text-sky-300">🧭 Explorador Armonioso de Grids (Del Grid 1B al 16)</h3>
-          <p class="text-[11px] text-slate-400">Todas las tablas tienen <b>columna izquierda fija</b> y secciones plegables. Haz clic en cualquier tema para abrirlo e ir directo a él.</p>
+          <h3 class="text-sm sm:text-base font-extrabold text-sky-300">🧭 Explorador Armonioso de Grids (Del Grid 1 al 16)</h3>
+          <p class="text-[11px] text-slate-400">Todas las tablas tienen <b>columna izquierda fija</b> y secciones plegables. Haz clic en <b>💰 1 · Tarifas Mensuales</b> para ver el desglose grado por grado de cada colegio o salta a cualquier tema.</p>
         </div>
         <div class="flex items-center gap-1.5 shrink-0">
           <button onclick="setAllGridsFolded(false)" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/35 text-emerald-300 text-[11px] font-bold transition-colors">📂 Abrir Todos</button>
@@ -1533,6 +1654,7 @@
         </div>
       </div>
       <div class="flex flex-wrap gap-1.5">
+        <button onclick="jumpToGrid('g1')" class="grid-pill-nav !border-emerald-400/60 !bg-emerald-500/15 !text-emerald-200 font-extrabold">💰 1 · Tarifas Mensuales (Desglose)</button>
         <button onclick="jumpToGrid('g1b')" class="grid-pill-nav">💵 1B · Costo 14 Años</button>
         <button onclick="jumpToGrid('g2')" class="grid-pill-nav">📅 2 · Edades Sara</button>
         <button onclick="jumpToGrid('g3')" class="grid-pill-nav">🎓 3 · ICFES y Nivel</button>
@@ -6043,15 +6165,15 @@
     const jcnState = { sched: 'hibrido', route: 'completa', early: true, dest: 'cas_alm', jcnYears: '2' };
     const costRankState = { mode: 'combo', asc: true };
     const COST_RANK_META = {
-      condeansurez:   { monthly: 2.95, eng: '🟠 B2–C1 · Cambridge (Pedir % C1)', happy: '🟢 Clima docente >4,5/5 · Disciplina positiva · 6 min', certs: '🏅 Cambridge Int. & Early Years · EFQM · 🇫🇷 Francés', log: 'Cal. A · 2,2 km · $0 bono' },
-      cni:            { monthly: 3.60, eng: '🟢 C1 Oficial · IELTS 11° (Web)',   happy: '🟡 Proyectos ABP · Verificar clima adm. con papás JCN', certs: '🌐 Diploma IB · 🏅 Cambridge ICE · 🇫🇷 Francés',       log: 'Cal. A (Grupo JCN) · 6,8 km · $0 bono' },
-      richmond:       { monthly: 3.75, eng: '🟡 B2–C1 · TOEFL (Pedir % C1)',     happy: '🟡 GPTS · ⚠️ Reseña FB sep-2025 (bullying 5a / normas)',          certs: '🇺🇸 Cognia (US High School Diploma)',                  log: 'Cal. B · 7,4 km · ⚠️ 11 cuotas/año · ✅ Convenio Compensar' },
-      clermont:       { monthly: 4.40, eng: '🟡 B2–C1 · IGCSE + TOEFL 11°',      happy: '🟢 Great Place to Study · "Aprendiendo felices"',       certs: '🏅 Cambridge IGCSE · 🇫🇷 Francés · EFQM',             log: 'Cal. B (1 cuadra CAS) · 6,7 km · $0 bono' },
-      buckingham:     { monthly: 4.65, eng: '🟢 B2/C1 · Exam. Cambridge Oblig.', happy: '🟢 Solo 12–20 alumnos/salón · HEI finlandés · 0 escándalos',    certs: '🌐 3 Programas IB · 🌍 CIS · 🇫🇷 DELF',               log: 'Cal. B (Cll. 214 CAS) · 6,6 km' },
-      cas_alm:        { monthly: 4.46, eng: '🟢 C1 Reportado · IB + ICE ($0)',   happy: '🟢 Great Place to Study · Playful Learning · Vie 2:30', certs: '🌐 Diploma IB · 🏅 Cambridge ICE · EFQM 6★',          log: 'Cal. A · 6,8 km · Con Almuerzo · $0 bono' },
-      vermont:        { monthly: 4.80, eng: '🟡 B2–C1 · Inmersión + IB',         happy: '🟡 Entra 8:00 a.m. · 0 tareas en CPA (IB+Mandarín)',    certs: '🌐 Diploma IB · 🇨🇳 Mandarín HSK · EFQM',              log: 'Cal. B · 5,5 km · $0 bono' },
-      sgs:            { monthly: 4.91, eng: '🟢 C1/C2 · IGCSE + AS/A-Levels',    happy: '🟢 GPTS · Tareas opcionales · CADI (⚠️ ruta 6:15 a.m.)',certs: '🏅 Cambridge A-Levels · EFQM 5★ · +45 clubes $0',     log: 'Cal. B · 3,1 km · Bono $20M' },
-      cgb:            { monthly: 7.60, eng: '🟢 C1/C2 Nativo (+50 países)',       happy: '🟢 KiVa · ~15 alumnos/salón · CCAs dentro del horario',  certs: '🌍 CIS + NEASC · 🌐 Triple Diploma (IB+US+Col) · IGCSE', log: 'Cal. B · 6,9 km · Bono USD $8k (Élite)' }
+      condeansurez:   { monthly: 2.95, eng: '🟠 B2–C1 · Cambridge (Pedir % C1)', happy: '🟢 Clima docente >4,5/5 · Disciplina positiva · 6 min', certs: '🏅 Cambridge Int. & Early Years · EFQM · 🇫🇷 Francés', log: 'Cal. A · 2,2 km · $0 bono', breakdown: 'Pensión $1,50M–$2,25M + Comida y Ruta opc. ~$900k–$1,0M = <b>~$2,85M–$3,25M/mes</b> · Matrícula $2,0M–$3,0M · Bono $0' },
+      cni:            { monthly: 3.60, eng: '🟢 C1 Oficial · IELTS 11° (Web)',   happy: '🟡 Proyectos ABP · Verificar clima adm. con papás JCN', certs: '🌐 Diploma IB · 🏅 Cambridge ICE · 🇫🇷 Francés',       log: 'Cal. A (Grupo JCN) · 6,8 km · $0 bono', breakdown: 'Plan Completo (Pensión + Comedor + Ruta incl.) = <b>$3,20M–$4,00M/mes</b> · Matrícula ~$3,2M–$4,0M · Bono $0' },
+      richmond:       { monthly: 3.75, eng: '🟡 B2–C1 · TOEFL (Pedir % C1)',     happy: '🟡 GPTS · ⚠️ Reseña FB sep-2025 (bullying 5a / normas)',          certs: '🇺🇸 Cognia (US High School Diploma)',                  log: 'Cal. B · 7,4 km · ⚠️ 11 cuotas/año · ✅ Convenio Compensar', breakdown: 'Pensión $2,15M–$2,82M + Cafet. $580k + Ruta $699k = <b>$3,43M–$4,10M/mes</b> · Matrícula $2,4M–$2,9M · Bono $0 (Dcto. Compensar)' },
+      clermont:       { monthly: 4.40, eng: '🟡 B2–C1 · IGCSE + TOEFL 11°',      happy: '🟢 Great Place to Study · "Aprendiendo felices"',       certs: '🏅 Cambridge IGCSE · 🇫🇷 Francés · EFQM',             log: 'Cal. B (1 cuadra CAS) · 6,7 km · $0 bono', breakdown: 'Pensión $2,72M–$3,75M + Comida y Ruta ~$1,15M = <b>~$3,87M–$4,85M/mes</b> · Matrícula $3,75M–$4,13M · Bono $0' },
+      buckingham:     { monthly: 4.65, eng: '🟢 B2/C1 · Exam. Cambridge Oblig.', happy: '🟢 Solo 12–20 alumnos/salón · HEI finlandés · 0 escándalos',    certs: '🌐 3 Programas IB · 🌍 CIS · 🇫🇷 DELF',               log: 'Cal. B (Cll. 214 CAS) · 6,6 km', breakdown: 'Pensión $2,75M–$4,05M + Comida y Ruta ~$1,15M = <b>~$4,15M–$4,90M/mes</b> · Matrícula $4,06M–$4,75M' },
+      cas_alm:        { monthly: 4.46, eng: '🟢 C1 Reportado · IB + ICE ($0)',   happy: '🟢 Great Place to Study · Playful Learning · Vie 2:30', certs: '🌐 Diploma IB · 🏅 Cambridge ICE · EFQM 6★',          log: 'Cal. A · 6,8 km · Con Almuerzo · $0 bono', breakdown: 'Afiche 2027: Pensión + Alimentación $3,72M–$3,77M + Ruta Bogotá $732k = <b>$4,45M–$4,50M/mes</b> (PK–Tr; 2°–11° c/alm.) · Matrícula $4,30M–$4,35M · Bono $0' },
+      vermont:        { monthly: 4.80, eng: '🟡 B2–C1 · Inmersión + IB',         happy: '🟡 Entra 8:00 a.m. · 0 tareas en CPA (IB+Mandarín)',    certs: '🌐 Diploma IB · 🇨🇳 Mandarín HSK · EFQM',              log: 'Cal. B · 5,5 km · $0 bono', breakdown: 'Pensión $3,25M–$3,50M + Cafet. $650k–$700k + Ruta $600k–$650k = <b>$4,50M–$4,85M/mes</b> · Matrícula $4,0M–$4,25M · Bono $0' },
+      sgs:            { monthly: 4.91, eng: '🟢 C1/C2 · IGCSE + AS/A-Levels',    happy: '🟢 GPTS · Tareas opcionales · CADI (⚠️ ruta 6:15 a.m.)',certs: '🏅 Cambridge A-Levels · EFQM 5★ · +45 clubes $0',     log: 'Cal. B · 3,1 km · Bono $20M', breakdown: 'Afiche 2027 c/Anticipo $20M: Pensión $3,182M + Alm. $973k + Ruta $755k = <b>$4,91M/mes</b> · Matrícula $6,25M <i>(Sin anticipo: $5,675M/mes)</i>' },
+      cgb:            { monthly: 7.60, eng: '🟢 C1/C2 Nativo (+50 países)',       happy: '🟢 KiVa · ~15 alumnos/salón · CCAs dentro del horario',  certs: '🌍 CIS + NEASC · 🌐 Triple Diploma (IB+US+Col) · IGCSE', log: 'Cal. B · 6,9 km · Bono USD $8k (Élite)', breakdown: 'PDF 25/26 (7 págs.): <i>Pág.1 Nursery (3a)</i> Pensión $3,36M ($4,45M c/ruta) · <b>Págs.2–6 Reception–Y8 (4a–6°) Pensión SOLA $6,35M–$6,72M ($7,44M–$7,81M c/Ruta $845k + Sist. $247k; o $6,60M–$6,97M s/ruta)</b> · <i>Pág.7 Y9–13</i> Pensión $5,67M + Alm. $791k (<b>$7,55M c/ruta</b>) · Anuales $8,89M–$9,94M · Bono USD $8k' }
     };
 
     function setCostRankMode(m) {
@@ -6163,6 +6285,12 @@
                 <span class="text-[11px]">${saveText}</span>
                 <span class="text-sm sm:text-base font-black text-white">${valText}</span>
               </div>
+            </div>
+
+            <!-- Desglose Mensual y Anual Visible + Botón Directo a Ficha Completa -->
+            <div class="mt-1.5 px-2.5 py-1.5 rounded-lg bg-slate-950/75 border border-slate-800/90 text-[11px] text-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
+              <div class="leading-snug">💵 <span class="text-emerald-300 font-semibold">Tarifas:</span> ${it.meta.breakdown || ''}</div>
+              <button type="button" onclick="event.stopPropagation(); jumpToSchoolFeeCard('${it.key}');" class="shrink-0 self-start sm:self-center px-2 py-0.5 rounded-md bg-emerald-500/15 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 text-[10.5px] font-bold transition-colors">🔍 Ver ficha tarifas ↓</button>
             </div>
 
             <!-- 4 Chips Armoniosos: Inglés C1 + Felicidad/Tareas + Certificaciones + Logística -->
@@ -6495,7 +6623,10 @@
             </tr>`;
           }).join('');
           elAfter.innerHTML = `
-            <div class="font-bold text-sky-300 mb-1.5">📊 Valor del 🇺🇸 CAS (Con Almuerzo en TODOS los grados + Ruta Bogotá $731.837/mes) según años en JCN:</div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 mb-1.5">
+              <div class="font-bold text-sky-300">📊 Valor del 🇺🇸 CAS (Con Almuerzo en TODOS los grados + Ruta Bogotá $731.837/mes) según años en JCN:</div>
+              <button type="button" onclick="jumpToSchoolFeeCard('cas_alm')" class="self-start px-2.5 py-0.5 rounded-md bg-emerald-500/15 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 text-[11px] font-bold transition-colors">🔍 Ver ficha completa de tarifas en Grid 1 ↓</button>
+            </div>
             <div class="overflow-x-auto">
               <table class="w-full text-left border-collapse text-[11px]">
                 <thead><tr class="border-b border-slate-700 text-slate-300">
@@ -6520,7 +6651,12 @@
               ? (total2027 + mat2 + (5 * m2028_5m) + (repY * year2PlusJcn))
               : (total2027 + (repY * year2PlusJcn));
             const remY = 14 - repY;
-            const cCost = destObj.full14 - (repY * destObj.annualPre);
+            let savedStep = repY * destObj.annualPre;
+            if (destObj.exactPreYears) {
+              savedStep = 0;
+              for (let i = 0; i < repY; i++) savedStep += (destObj.exactPreYears[i] || destObj.annualPre);
+            }
+            const cCost = destObj.full14 - savedStep;
             const tot = jCostStep + cCost;
             const baseTot = (isCalB ? (total2027 + mat2 + (5 * m2028_5m)) : total2027) + destObj.full14;
             const saveVsPK = baseTot - tot;
@@ -6536,8 +6672,13 @@
               <td class="p-1.5 text-emerald-400">${repY === 0 ? 'Base (14 años en colegio)' : `Ahorras <b>$${saveVsPK.toFixed(1).replace('.', ',')}M</b> vs. entrar en Prekínder`}</td>
             </tr>`;
           }).join('');
+          const selMeta = COST_RANK_META[jcnState.dest] || {};
           elAfter.innerHTML = `
-            <div class="font-bold text-sky-300 mb-1.5">📊 ¿Cómo cambia el valor de ${destObj.name} según cuántos años haga Sara en el JCN?</div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5 mb-1.5">
+              <div class="font-bold text-sky-300">📊 ¿Cómo cambia el valor de ${destObj.name} según cuántos años haga Sara en el JCN?</div>
+              <button type="button" onclick="jumpToSchoolFeeCard('${jcnState.dest}')" class="self-start px-2.5 py-0.5 rounded-md bg-emerald-500/15 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 text-[11px] font-bold transition-colors">🔍 Ver ficha completa de tarifas en Grid 1 ↓</button>
+            </div>
+            ${selMeta.breakdown ? `<div class="mb-2 px-2.5 py-1.5 rounded-lg bg-slate-950/80 border border-slate-800 text-[11px] text-slate-200">💵 <b class="text-emerald-300">Desglose Mensual / Anual:</b> ${selMeta.breakdown}</div>` : ''}
             <div class="overflow-x-auto">
               <table class="w-full text-left border-collapse text-[11px]">
                 <thead><tr class="border-b border-slate-700 text-slate-300">
@@ -6551,7 +6692,7 @@
                 <tbody class="divide-y divide-slate-800">${steps}</tbody>
               </table>
             </div>
-            <div class="mt-1.5 text-[11px] text-amber-300">💡 <b>Costo anual Preescolar en este colegio (~$${destObj.annualPre.toFixed(1).replace('.', ',')}M/año) vs. JCN ($${year2PlusJcn.toFixed(1).replace('.', ',')}M/año):</b> Por cada año adicional que Sara haga en el JCN, te ahorras <b>~$${(destObj.annualPre - year2PlusJcn).toFixed(1).replace('.', ',')}M netos</b>.${destObj.ant > 0 ? ` <i>(Nota: incluye anticipo/bono de entrada de $${destObj.ant.toFixed(0)}M).</i>` : ''}</div>
+            <div class="mt-1.5 text-[11px] text-amber-300">💡 <b>Costo anual Preescolar en este colegio (~$${destObj.annualPre.toFixed(1).replace('.', ',')}M/año) vs. JCN ($${year2PlusJcn.toFixed(1).replace('.', ',')}M/año):</b> Por cada año adicional que Sara haga en el JCN, te ahorras <b>~$${(destObj.annualPre - year2PlusJcn).toFixed(1).replace('.', ',')}M netos</b>.${destObj.ant > 0 ? ` <i>(Nota: incluye anticipo/bono de entrada de $${destObj.ant.toFixed(1).replace('.0', '')}M).</i>` : ''}</div>
           `;
         }
       }
@@ -7773,6 +7914,31 @@
   </script>
 
   <script>
+    function jumpToSchoolFeeCard(key) {
+      const sec = document.querySelector('.aspect-section[data-cat="g1"]');
+      if (sec) {
+        sec.style.display = 'block';
+        sec.classList.remove('grid-folded');
+        const btn = sec.querySelector('.grid-acc-btn');
+        if (btn) btn.textContent = '▾ Ocultar';
+      }
+      const target = document.getElementById('fee-card-' + key) || sec;
+      if (target) {
+        target.classList.remove('fee-card-highlight');
+        void target.offsetWidth;
+        target.classList.add('fee-card-highlight');
+        target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      if (key === 'cgb') {
+        const tbl = document.getElementById('cgb-pdf-7pages-table');
+        if (tbl) {
+          tbl.classList.remove('fee-card-highlight');
+          void tbl.offsetWidth;
+          tbl.classList.add('fee-card-highlight');
+        }
+      }
+    }
+
     function jumpToGrid(cat) {
       const sec = document.querySelector('.aspect-section[data-cat="' + cat + '"]');
       if (!sec) return;
@@ -7784,7 +7950,7 @@
     }
 
     function setAllGridsFolded(folded) {
-      document.querySelectorAll('.aspect-section[data-cat]:not([data-cat="g1"])').forEach(sec => {
+      document.querySelectorAll('.aspect-section[data-cat]').forEach(sec => {
         if (!folded) sec.style.display = 'block';
         sec.classList.toggle('grid-folded', folded);
         const btn = sec.querySelector('.grid-acc-btn');
@@ -7793,7 +7959,7 @@
     }
 
     document.addEventListener('DOMContentLoaded', function() {
-      const secs = document.querySelectorAll('.aspect-section[data-cat]:not([data-cat="g1"])');
+      const secs = document.querySelectorAll('.aspect-section[data-cat]');
       secs.forEach(sec => {
         const firstChild = sec.firstElementChild;
         if (!firstChild || firstChild.classList.contains('grid-acc-header-wrap')) return;
